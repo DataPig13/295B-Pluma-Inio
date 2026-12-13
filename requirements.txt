@@ -1,0 +1,24 @@
+# Dependencias identificadas en los notebooks (Python 3.12 recomendado).
+numpy
+pandas
+scipy
+matplotlib
+xarray
+netCDF4
+rasterio
+scikit-learn
+statsmodels
+utide
+astral
+gsw
+pyrsktools
+requests
+earthengine-api
+Pillow
+imageio
+imageio-ffmpeg
+jupyter
+ipykernel
+ipython
+tzdata
+PyQt5
