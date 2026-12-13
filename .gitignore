@@ -1,0 +1,14 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+.venv/
+.cdsapirc
+.netrc
+datos_raw/
+resultados/
+*.nc
+*.tif
+*.npz
+*.SAFE/
+*.zip
